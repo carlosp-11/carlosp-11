@@ -45,6 +45,7 @@ More at **[carlosp11.es/en/projects](https://carlosp11.es/en/projects/)**.
 
 **Frontend** — React, React Native, Astro, Preact, Next.js, TypeScript, Tailwind CSS
 **Backend** — Laravel (PHP), Node, NestJS, PostgreSQL, MongoDB, REST APIs
+**CMS** — WordPress, WooCommerce, custom FSE themes, ACF
 **Quality & DevOps** — Vitest, Playwright, PHPUnit, Biome, GitHub Actions, Docker, Render
 **Product** — technical SEO, WCAG 2.2 AA accessibility, Core Web Vitals, i18n, CI/CD
 
