@@ -2,27 +2,27 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Based%20in-Tenerife%20%C2%B7%20Canary%20Islands-f5f1e6?style=for-the-badge&labelColor=0a0a0a" alt="Based in Tenerife, Canary Islands">
-  <img src="https://img.shields.io/badge/Remote-Spain%20%26%20Europe%20%C2%B7%20CET-f5f1e6?style=for-the-badge&labelColor=0a0a0a" alt="Remote across Spain and Europe, CET">
-  <img src="https://img.shields.io/badge/In%20production-20%20projects%20since%202023-ff2d8a?style=for-the-badge&labelColor=0a0a0a" alt="20 projects in production since 2023">
+  <img src="https://img.shields.io/badge/Remote-Spain%20%26%20Europe%20%C2%B7%20WET-f5f1e6?style=for-the-badge&labelColor=0a0a0a" alt="Remote across Spain and Europe, WET">
+  <img src="https://img.shields.io/badge/In%20production-36%20projects%20since%202023-ff2d8a?style=for-the-badge&labelColor=0a0a0a" alt="36 projects in production since 2023">
 </p>
 
 # Carlos Ponce
 
-**Full Stack Developer — React + Laravel.** Tenerife, Canary Islands (Spain). Remote across Spain and Europe, CET.
+**Full Stack Developer — React + Laravel.** Tenerife, Canary Islands (Spain). In person in the Canary Islands, remote across Spain and Europe (Canary Islands time, WET).
 
-I build and ship web and mobile products end-to-end: interface, API, database, CI/CD and deployment. Twenty projects in production since 2023 — client sites, WooCommerce stores, React SPAs and an educational resource — with WCAG 2.2 AA accessibility, technical SEO and Core Web Vitals treated as part of the definition of done, not as a later pass.
+I build and ship web and mobile products end-to-end: interface, API, database, CI/CD and deployment. 36 projects in production since 2023 — client sites, WooCommerce stores, React and Laravel apps and an educational resource — with WCAG 2.2 AA accessibility, technical SEO and Core Web Vitals treated as part of the definition of done, not as a later pass.
 
 Philosophy graduate (UCV) turned developer in 2023. That is less of a curiosity than it sounds: naming, separating problems and knowing which decision can be deferred are the same skill in both trades.
 
 > [!NOTE]
-> Currently working for [Agencia Xpandex](https://xpandex.es), building client sites.
+> Currently at [Xpandex](https://xpandex.es), and open to collaborating on projects with other teams.
 
 ## Selected work
 
 | Project | What it is | Stack |
 |---|---|---|
-| [<img src="assets/turismourbano.webp" width="240" alt="Screenshot of the turismourbano.net real-estate platform"><br>**turismourbano.net**](https://turismourbano.net) | Multilingual real-estate platform, first render under 1.5 s | React 19 · Laravel · PostgreSQL |
-| [<img src="assets/itinerario-cuc.webp" width="240" alt="Screenshot of the Itinerario CUC virtual tour"><br>**itinerariocuc.onrender.com**](https://itinerariocuc.onrender.com) | Master's thesis on the sculptures of Caracas' University City: 8 stops with 3D models, 9 mini-games. 192 ms LCP, zero WCAG 2.2 AA violations | Astro · Preact · Content Collections |
+| [<img src="assets/turismourbano.webp" width="240" alt="Screenshot of the turismourbano.net real-estate platform"><br>**turismourbano.net**](https://turismourbano.net) | Multilingual real-estate platform: prerendered React SPA and a Laravel API with a two-factor back office | React 18 · Laravel 12 · PostgreSQL |
+| [<img src="assets/itinerario-cuc.webp" width="240" alt="Screenshot of the Itinerario CUC virtual tour"><br>**itinerariocuc.onrender.com**](https://itinerariocuc.onrender.com) | Website for Gloria Díaz's master's thesis on the sculptures of Caracas' University City, which I programmed: 8 stops with 3D models, 9 mini-games. 192 ms LCP, zero WCAG 2.2 AA violations | Astro · Preact · Content Collections |
 | [<img src="assets/alejandrofitness.webp" width="240" alt="Screenshot of the alejandrofitness.com coaching site"><br>**alejandrofitness.com**](https://alejandrofitness.com) | Coaching site with a private client area: magic-link auth and strict row-level security | Astro 6 · Supabase · Tailwind 4 |
 | [<img src="assets/metodoluciano.webp" width="240" alt="Screenshot of the metodoluciano.com personal trainer site"><br>**metodoluciano.com**](https://metodoluciano.com) | Personal trainer working at the client's home. Audience over 60, so accessibility was a starting constraint rather than a final layer | Astro |
 | [<img src="assets/shaktimandalas.webp" width="240" alt="Screenshot of the shaktimandalas.com art therapy studio and shop"><br>**shaktimandalas.com**](https://shaktimandalas.com) | Art therapy studio with a WooCommerce shop. GSAP motion on the narrative pages, zero kilobytes at checkout | WordPress FSE · WooCommerce · GSAP |
@@ -51,10 +51,11 @@ More at **[carlosp11.es/en/projects](https://carlosp11.es/en/projects/)**.
 
 ## Background
 
-- **2026 —** Full Stack Developer at Agencia Xpandex
+- **2026 —** Full Stack Developer at Xpandex
+- **2026 —** Master's Degree in Website and Web Application Development, UOC (in progress)
 - **2023–2025 —** cross-platform mobile developer (React Native + TypeScript, 16 months) and freelance fullstack work
 - **2023 —** Intensive fullstack bootcamp, 4Geeks Academy
-- **2022–2023 —** University Expert in Network Systems Administration, UNED
+- **2022–2024 —** University Expert in Network Systems Administration, UNED
 - **—** BA in Philosophy, Universidad Central de Venezuela
 
 Spanish native · English B2 (Linguaskill, Cambridge)
